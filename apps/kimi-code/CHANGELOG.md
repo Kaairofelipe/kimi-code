@@ -1,5 +1,11 @@
 # @moonshot-ai/kimi-code
 
+## 0.5.1
+
+### Patch Changes
+
+- [#167](https://github.com/MoonshotAI/kimi-code/pull/167) [`b5981a5`](https://github.com/MoonshotAI/kimi-code/commit/b5981a523b66ff2fd5f09a7e66075628b94683c8) - Introduce `ModelProvider` interface and `SingleModelProvider` to decouple `Agent` from `ProviderManager`.
+
 ## 0.5.0
 
 ### Minor Changes
